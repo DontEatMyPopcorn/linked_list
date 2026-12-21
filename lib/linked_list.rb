@@ -65,7 +65,7 @@ class LinkedList
   def pop
     return nil if @head.nil?
 
-    popped_node = @head
+    puts @head.value
     @head = @head.next_node
   end
 

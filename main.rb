@@ -5,6 +5,10 @@ require_relative 'lib/node'
 #
 list = LinkedList.new
 
+puts list
+
+puts 'time to make the list:'
+
 list.append('dog')
 list.append('cat')
 list.prepend('parrot')
@@ -22,8 +26,9 @@ puts "position 1: #{list.at(1)}"
 puts "position 2: #{list.at(2)}"
 puts "position 40: #{list.at(40)}"
 
-# list.pop
-# p list
+puts 'POP'
+list.pop
+puts list
 puts "contains parrot?: #{list.contains?('parrot')}"
 puts "contains dog?: #{list.contains?('dog')}"
 puts "contains cat?: #{list.contains?('cat')}"
